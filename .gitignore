@@ -1,3 +1,6 @@
 .omx/
 projects/
 golang/interview/
+/pdf/
+/tools/pdf/node_modules/
+/tools/pdf/.build/

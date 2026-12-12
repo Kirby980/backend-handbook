@@ -1,0 +1,18 @@
+{
+  "name": "backend-handbook-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把各专题 Markdown 编译为单册 PDF",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:one": "node build.mjs"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "katex": "^0.16.22",
+    "marked": "^12.0.2",
+    "mermaid": "^11.12.0",
+    "puppeteer-core": "^24.31.0"
+  }
+}
